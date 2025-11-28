@@ -1,0 +1,15 @@
+# Links
+
+- [Libro "Black hat Rust"](https://kerkour.com/black-hat-rust)
+- [Articolo Microsoft che parla di malware in Rust](https://www.microsoft.com/en-us/security/blog/2025/06/27/unveiling-rift-enhancing-rust-malware-analysis-through-pattern-matching/)
+- [Articolo Microsoft, il 70% delle CVE sono dovute ad errori di memory safety](https://www.microsoft.com/en-us/msrc/blog/2019/07/we-need-a-safer-systems-programming-language)
+- [Microsoft sperimenterà con Rust](https://www.microsoft.com/en-us/msrc/blog/2019/07/why-rust-for-safe-systems-programming)
+- [Ora si possono scrivere drivers per Windows in Rust](https://techcommunity.microsoft.com/blog/windowsdriverdev/towards-rust-in-windows-drivers/4449718)
+- [Canonical introduce sudo-rs in Ubuntu 25.10](https://discourse.ubuntu.com/t/adopting-sudo-rs-by-default-in-ubuntu-25-10/60583)
+- [Databento riscrive il gateway in Rust](https://databento.com/blog/live-subscription-gateway-rust)
+- [Cloudflare introduce Rust](https://blog.cloudflare.com/20-percent-internet-upgrade/)
+- [Are we web yet?](https://www.arewewebyet.org/)
+- [Are we learining yet?](https://www.arewelearningyet.com/)
+- [Are we game yet?](https://arewegameyet.rs/)
+- [Google riscrive Magika AI in Rust](https://opensource.googleblog.com/2025/11/announcing-magika-10-now-faster-smarter.html)
+- [Zed, editor di testo scritto in Rust](https://zed.dev/)
